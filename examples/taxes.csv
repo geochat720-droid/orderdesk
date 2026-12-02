@@ -1,0 +1,5 @@
+region,category,rate
+US,*,0.05
+US-CA,standard,0.0725
+US-CA,books,0
+US-NY,clothing,0
